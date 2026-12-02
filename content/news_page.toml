@@ -3,10 +3,21 @@ title = "News"
 description = "Latest updates from our group."
 
 [[items]]
-title = "Four papers accepted at TMM, NeurIPS, and AAAI"
-subtitle = ""
-date = "2026-12"
-content = "IEEE Transactions on Multimedia accepted TS-DP, and NeurIPS 2026 accepted ElegantVLA. WM4VLA and Rethinking Calibration were both accepted to AAAI 2027."
+title = "WM4VLA and Rethinking Calibration accepted to AAAI 2027"
+date = "2026-11"
+content = "AAAI 2027 accepted two papers from the group, one on world model foresight for real-time robot control and one on calibration for vision–language model pruning."
+tags = ["Publication"]
+
+[[items]]
+title = "ElegantVLA accepted to NeurIPS 2026"
+date = "2026-09"
+content = "ElegantVLA adapts computation across a vision–language–action model as a robot task progresses."
+tags = ["Publication"]
+
+[[items]]
+title = "TS-DP accepted by IEEE TMM"
+date = "2026-09"
+content = "IEEE Transactions on Multimedia accepted TS-DP, which uses reinforcement learning to adapt speculative decoding for diffusion policies."
 tags = ["Publication"]
 
 [[items]]

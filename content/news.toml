@@ -1,6 +1,14 @@
 [[news]]
-date = "2026-12"
-content = "Four papers accepted 🎉 TS-DP at IEEE TMM, ElegantVLA at NeurIPS 2026, and WM4VLA and Rethinking Calibration at AAAI 2027."
+date = "2026-11"
+content = "WM4VLA and Rethinking Calibration accepted to AAAI 2027 🎉"
+
+[[news]]
+date = "2026-09"
+content = "ElegantVLA accepted to NeurIPS 2026 🎉"
+
+[[news]]
+date = "2026-09"
+content = "TS-DP accepted by IEEE TMM 🎉"
 
 [[news]]
 date = "2026-05"

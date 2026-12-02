@@ -3,10 +3,21 @@ title = "动态"
 description = "课题组最新动态。"
 
 [[items]]
-title = "四篇论文获 TMM、NeurIPS 和 AAAI 录用"
-subtitle = ""
-date = "2026-12"
-content = "TS-DP 获 IEEE Transactions on Multimedia 录用，ElegantVLA 获 NeurIPS 2026 录用。WM4VLA 和 Rethinking Calibration 均获 AAAI 2027 录用。"
+title = "WM4VLA 和 Rethinking Calibration 获 AAAI 2027 录用"
+date = "2026-11"
+content = "两篇论文分别研究如何用世界模型预测机器人执行动作时的观测，以及如何为视觉语言模型的权重剪枝选择校准数据。"
+tags = ["论文"]
+
+[[items]]
+title = "ElegantVLA 获 NeurIPS 2026 录用"
+date = "2026-09"
+content = "ElegantVLA 根据机器人任务的执行阶段，动态调整视觉语言动作模型各模块的计算量。"
+tags = ["论文"]
+
+[[items]]
+title = "TS-DP 获 IEEE TMM 录用"
+date = "2026-09"
+content = "TS-DP 使用强化学习调整推测解码策略，以加速扩散策略推理。"
 tags = ["论文"]
 
 [[items]]

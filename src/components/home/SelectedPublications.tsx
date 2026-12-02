@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import { Publication } from '@/types/publication';
+import PaperScreenshot from '@/components/publications/PaperScreenshot';
 import { useMessages } from '@/lib/i18n/useMessages';
 
 interface SelectedPublicationsProps {
@@ -70,6 +71,11 @@ export default function SelectedPublications({ publications, title, enableOnePag
                             <p className="text-sm text-neutral-500 dark:text-neutral-500 line-clamp-2">
                                 {pub.description}
                             </p>
+                        )}
+                        {pub.screenshot && (
+                            <div className="mt-3 max-w-sm">
+                                <PaperScreenshot file={pub.screenshot} title={pub.title} />
+                            </div>
                         )}
                     </motion.div>
                 ))}

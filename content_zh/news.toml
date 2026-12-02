@@ -1,6 +1,14 @@
 [[news]]
-date = "2026-12"
-content = "四篇论文获录用 🎉 TS-DP 获 IEEE TMM 录用，ElegantVLA 获 NeurIPS 2026 录用，WM4VLA 和 Rethinking Calibration 获 AAAI 2027 录用。"
+date = "2026-11"
+content = "WM4VLA 和 Rethinking Calibration 获 AAAI 2027 录用 🎉"
+
+[[news]]
+date = "2026-09"
+content = "ElegantVLA 获 NeurIPS 2026 录用 🎉"
+
+[[news]]
+date = "2026-09"
+content = "TS-DP 获 IEEE TMM 录用 🎉"
 
 [[news]]
 date = "2026-05"
