@@ -3,46 +3,36 @@ title = "News"
 description = "Latest updates from our group."
 
 [[items]]
-title = "Real-Time VLAs with World Model Foresight accepted to AAAI 2027"
+title = "WM4VLA and Rethinking Calibration accepted to AAAI 2027"
 date = "2026-11"
 tags = ["Publication"]
 
 [[items]]
-title = "Rethinking Calibration for Vision–Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity accepted to AAAI 2027"
-date = "2026-11"
-tags = ["Publication"]
-
-[[items]]
-title = "ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models accepted to NeurIPS 2026"
+title = "ElegantVLA accepted to NeurIPS 2026"
 date = "2026-09"
 tags = ["Publication"]
 
 [[items]]
-title = "TS-DP: Reinforcement Speculative Decoding for Temporal Adaptive Diffusion Policy Acceleration accepted by IEEE TMM"
+title = "TS-DP accepted by IEEE TMM"
 date = "2026-09"
 tags = ["Publication"]
 
 [[items]]
-title = "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning accepted to ICML 2026"
+title = "Sparse ActionGen accepted to ICML 2026"
 date = "2026-05"
 tags = ["Publication"]
 
 [[items]]
-title = "Test-time Sparsity for Extreme Fast Action Diffusion accepted to CVPR 2026"
+title = "Test-time Sparsity accepted to CVPR 2026"
 date = "2026-02"
 tags = ["Publication"]
 
 [[items]]
-title = "SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration accepted to ICLR 2026"
+title = "SP-VLA and BAC accepted to ICLR 2026"
 date = "2026-01"
 tags = ["Publication"]
 
 [[items]]
-title = "Block-wise Adaptive Caching for Accelerating Diffusion Policy accepted to ICLR 2026"
-date = "2026-01"
-tags = ["Publication"]
-
-[[items]]
-title = "Prance: Joint token-optimization and structural channel-pruning for adaptive vit inference accepted by IEEE TPAMI"
+title = "PRANCE accepted by IEEE TPAMI"
 date = "2025-10"
 tags = ["Publication"]

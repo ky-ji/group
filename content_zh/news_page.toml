@@ -3,46 +3,36 @@ title = "动态"
 description = "课题组最新动态。"
 
 [[items]]
-title = "Real-Time VLAs with World Model Foresight 获 AAAI 2027 录用"
+title = "WM4VLA 和 Rethinking Calibration 获 AAAI 2027 录用"
 date = "2026-11"
 tags = ["论文"]
 
 [[items]]
-title = "Rethinking Calibration for Vision–Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity 获 AAAI 2027 录用"
-date = "2026-11"
-tags = ["论文"]
-
-[[items]]
-title = "ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models 获 NeurIPS 2026 录用"
+title = "ElegantVLA 获 NeurIPS 2026 录用"
 date = "2026-09"
 tags = ["论文"]
 
 [[items]]
-title = "TS-DP: Reinforcement Speculative Decoding for Temporal Adaptive Diffusion Policy Acceleration 获 IEEE TMM 录用"
+title = "TS-DP 获 IEEE TMM 录用"
 date = "2026-09"
 tags = ["论文"]
 
 [[items]]
-title = "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning 获 ICML 2026 录用"
+title = "Sparse ActionGen 获 ICML 2026 录用"
 date = "2026-05"
 tags = ["论文"]
 
 [[items]]
-title = "Test-time Sparsity for Extreme Fast Action Diffusion 获 CVPR 2026 录用"
+title = "Test-time Sparsity 获 CVPR 2026 录用"
 date = "2026-02"
 tags = ["论文"]
 
 [[items]]
-title = "SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration 获 ICLR 2026 录用"
+title = "SP-VLA 和 BAC 获 ICLR 2026 录用"
 date = "2026-01"
 tags = ["论文"]
 
 [[items]]
-title = "Block-wise Adaptive Caching for Accelerating Diffusion Policy 获 ICLR 2026 录用"
-date = "2026-01"
-tags = ["论文"]
-
-[[items]]
-title = "Prance: Joint token-optimization and structural channel-pruning for adaptive vit inference 获 IEEE TPAMI 录用"
+title = "PRANCE 获 IEEE TPAMI 录用"
 date = "2025-10"
 tags = ["论文"]

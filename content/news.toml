@@ -1,35 +1,27 @@
 [[news]]
 date = "2026-11"
-content = "Real-Time VLAs with World Model Foresight accepted to AAAI 2027"
-
-[[news]]
-date = "2026-11"
-content = "Rethinking Calibration for Vision–Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity accepted to AAAI 2027"
+content = "WM4VLA and Rethinking Calibration accepted to AAAI 2027"
 
 [[news]]
 date = "2026-09"
-content = "ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models accepted to NeurIPS 2026"
+content = "ElegantVLA accepted to NeurIPS 2026"
 
 [[news]]
 date = "2026-09"
-content = "TS-DP: Reinforcement Speculative Decoding for Temporal Adaptive Diffusion Policy Acceleration accepted by IEEE TMM"
+content = "TS-DP accepted by IEEE TMM"
 
 [[news]]
 date = "2026-05"
-content = "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning accepted to ICML 2026"
+content = "Sparse ActionGen accepted to ICML 2026"
 
 [[news]]
 date = "2026-02"
-content = "Test-time Sparsity for Extreme Fast Action Diffusion accepted to CVPR 2026"
+content = "Test-time Sparsity accepted to CVPR 2026"
 
 [[news]]
 date = "2026-01"
-content = "SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration accepted to ICLR 2026"
-
-[[news]]
-date = "2026-01"
-content = "Block-wise Adaptive Caching for Accelerating Diffusion Policy accepted to ICLR 2026"
+content = "SP-VLA and BAC accepted to ICLR 2026"
 
 [[news]]
 date = "2025-10"
-content = "Prance: Joint token-optimization and structural channel-pruning for adaptive vit inference accepted by IEEE TPAMI"
+content = "PRANCE accepted by IEEE TPAMI"
