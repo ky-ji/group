@@ -3,9 +3,8 @@ title = "Home"
 
 [profile]
 research_interests = [
-  "Efficient Deep Learning",
-  "Efficient Embodied AI",
-  "Vision-Language-Action Models"
+  "Efficient Embodied System",
+  "Agentic Embodied Model"
 ]
 
 [[sections]]
