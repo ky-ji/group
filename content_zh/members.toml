@@ -58,25 +58,7 @@ label = "硕士生"
 
 
 [[groups.members]]
-name = "陈磊"
-role = "硕士生"
-year = "2024级"
-# interests = ["具身智能", "视觉-语言-动作模型"]
-
-[[groups.members]]
 name = "姜佳成"
-role = "硕士生"
-year = "2024级"
-# interests = ["具身智能", "视觉-语言-动作模型"]
-
-[[groups.members]]
-name = "李迎欣"
-role = "硕士生"
-year = "2024级"
-# interests = ["具身智能", "视觉-语言-动作模型"]
-
-[[groups.members]]
-name = "李群"
 role = "硕士生"
 year = "2024级"
 # interests = ["具身智能", "视觉-语言-动作模型"]
@@ -155,3 +137,21 @@ homepage = "https://scholar.google.com/citations?user=0LBP5eIAAAAJ&hl=zh-CN"
 role = "已毕业硕士"
 year = "2023级"
 note = "现就读于新加坡国立大学"
+
+[[groups.members]]
+name = "陈磊"
+role = "已毕业硕士"
+year = "2024级"
+note = "现就职于腾讯"
+
+[[groups.members]]
+name = "李迎欣"
+role = "已毕业硕士"
+year = "2024级"
+note = "现就职于字节跳动"
+
+[[groups.members]]
+name = "李群"
+role = "已毕业硕士"
+year = "2024级"
+note = "现就职于腾讯"

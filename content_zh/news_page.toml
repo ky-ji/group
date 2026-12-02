@@ -3,6 +3,13 @@ title = "动态"
 description = "课题组最新动态。"
 
 [[items]]
+title = "四篇论文获 TMM、NeurIPS 和 AAAI 录用"
+subtitle = ""
+date = "2026-12"
+content = "TS-DP 获 IEEE Transactions on Multimedia 录用，ElegantVLA 获 NeurIPS 2026 录用。WM4VLA 和 Rethinking Calibration 均获 AAAI 2027 录用。"
+tags = ["论文"]
+
+[[items]]
 title = "ICML 2026 论文接收"
 subtitle = ""
 date = "2026-05"

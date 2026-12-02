@@ -3,6 +3,13 @@ title = "News"
 description = "Latest updates from our group."
 
 [[items]]
+title = "Four papers accepted at TMM, NeurIPS, and AAAI"
+subtitle = ""
+date = "2026-12"
+content = "IEEE Transactions on Multimedia accepted TS-DP, and NeurIPS 2026 accepted ElegantVLA. WM4VLA and Rethinking Calibration were both accepted to AAAI 2027."
+tags = ["Publication"]
+
+[[items]]
 title = "ICML 2026 Paper Accepted"
 subtitle = ""
 date = "2026-05"

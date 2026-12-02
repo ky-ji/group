@@ -55,25 +55,7 @@ label = "Master Students"
 
 
 [[groups.members]]
-name = "Lei Chen"
-role = "Master Student"
-year = "2024"
-# interests = ["Embodied AI", "Vision-Language-Action Models"]
-
-[[groups.members]]
 name = "Jiacheng Jiang"
-role = "Master Student"
-year = "2024"
-# interests = ["Embodied AI", "Vision-Language-Action Models"]
-
-[[groups.members]]
-name = "Yingxin Li"
-role = "Master Student"
-year = "2024"
-# interests = ["Embodied AI", "Vision-Language-Action Models"]
-
-[[groups.members]]
-name = "Qun Li"
 role = "Master Student"
 year = "2024"
 # interests = ["Embodied AI", "Vision-Language-Action Models"]
@@ -156,3 +138,21 @@ homepage = "https://scholar.google.com/citations?user=0LBP5eIAAAAJ&hl=zh-CN"
 role = "Former Master Student"
 year = "2023"
 note = "Now at NUS"
+
+[[groups.members]]
+name = "Lei Chen"
+role = "Former Master Student"
+year = "2024"
+note = "Now at Tencent"
+
+[[groups.members]]
+name = "Yingxin Li"
+role = "Former Master Student"
+year = "2024"
+note = "Now at ByteDance"
+
+[[groups.members]]
+name = "Qun Li"
+role = "Former Master Student"
+year = "2024"
+note = "Now at Tencent"
