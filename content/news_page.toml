@@ -3,40 +3,46 @@ title = "News"
 description = "Latest updates from our group."
 
 [[items]]
-title = "WM4VLA and Rethinking Calibration accepted to AAAI 2027"
+title = "Real-Time VLAs with World Model Foresight accepted to AAAI 2027"
 date = "2026-11"
-content = "AAAI 2027 accepted two papers from the group, one on world model foresight for real-time robot control and one on calibration for vision–language model pruning."
 tags = ["Publication"]
 
 [[items]]
-title = "ElegantVLA accepted to NeurIPS 2026"
+title = "Rethinking Calibration for Vision–Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity accepted to AAAI 2027"
+date = "2026-11"
+tags = ["Publication"]
+
+[[items]]
+title = "ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models accepted to NeurIPS 2026"
 date = "2026-09"
-content = "ElegantVLA adapts computation across a vision–language–action model as a robot task progresses."
 tags = ["Publication"]
 
 [[items]]
-title = "TS-DP accepted by IEEE TMM"
+title = "TS-DP: Reinforcement Speculative Decoding for Temporal Adaptive Diffusion Policy Acceleration accepted by IEEE TMM"
 date = "2026-09"
-content = "IEEE Transactions on Multimedia accepted TS-DP, which uses reinforcement learning to adapt speculative decoding for diffusion policies."
 tags = ["Publication"]
 
 [[items]]
-title = "ICML 2026 Paper Accepted"
-subtitle = ""
+title = "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning accepted to ICML 2026"
 date = "2026-05"
-content = "One paper on efficient diffusion policy acceleration accepted by ICML 2026."
 tags = ["Publication"]
 
 [[items]]
-title = "CVPR 2026 Paper Accepted"
-subtitle = ""
+title = "Test-time Sparsity for Extreme Fast Action Diffusion accepted to CVPR 2026"
 date = "2026-02"
-content = "One paper on efficient action diffusion models accepted by CVPR 2026."
 tags = ["Publication"]
 
 [[items]]
-title = "ICLR 2026 Papers Accepted"
-subtitle = ""
+title = "SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration accepted to ICLR 2026"
 date = "2026-01"
-content = "Two papers on efficient embodied models accepted by ICLR 2026."
+tags = ["Publication"]
+
+[[items]]
+title = "Block-wise Adaptive Caching for Accelerating Diffusion Policy accepted to ICLR 2026"
+date = "2026-01"
+tags = ["Publication"]
+
+[[items]]
+title = "Prance: Joint token-optimization and structural channel-pruning for adaptive vit inference accepted by IEEE TPAMI"
+date = "2025-10"
 tags = ["Publication"]

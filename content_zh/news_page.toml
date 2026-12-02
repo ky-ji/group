@@ -3,40 +3,46 @@ title = "动态"
 description = "课题组最新动态。"
 
 [[items]]
-title = "WM4VLA 和 Rethinking Calibration 获 AAAI 2027 录用"
+title = "Real-Time VLAs with World Model Foresight 获 AAAI 2027 录用"
 date = "2026-11"
-content = "两篇论文分别研究如何用世界模型预测机器人执行动作时的观测，以及如何为视觉语言模型的权重剪枝选择校准数据。"
 tags = ["论文"]
 
 [[items]]
-title = "ElegantVLA 获 NeurIPS 2026 录用"
+title = "Rethinking Calibration for Vision–Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity 获 AAAI 2027 录用"
+date = "2026-11"
+tags = ["论文"]
+
+[[items]]
+title = "ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models 获 NeurIPS 2026 录用"
 date = "2026-09"
-content = "ElegantVLA 根据机器人任务的执行阶段，动态调整视觉语言动作模型各模块的计算量。"
 tags = ["论文"]
 
 [[items]]
-title = "TS-DP 获 IEEE TMM 录用"
+title = "TS-DP: Reinforcement Speculative Decoding for Temporal Adaptive Diffusion Policy Acceleration 获 IEEE TMM 录用"
 date = "2026-09"
-content = "TS-DP 使用强化学习调整推测解码策略，以加速扩散策略推理。"
 tags = ["论文"]
 
 [[items]]
-title = "ICML 2026 论文接收"
-subtitle = ""
+title = "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning 获 ICML 2026 录用"
 date = "2026-05"
-content = "1篇关于高效扩散策略加速的论文被 ICML 2026 接收。"
 tags = ["论文"]
 
 [[items]]
-title = "CVPR 2026 论文接收"
-subtitle = ""
+title = "Test-time Sparsity for Extreme Fast Action Diffusion 获 CVPR 2026 录用"
 date = "2026-02"
-content = "1篇关于高效动作扩散模型的论文被 CVPR 2026 接收。"
 tags = ["论文"]
 
 [[items]]
-title = "ICLR 2026 论文接收"
-subtitle = ""
+title = "SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration 获 ICLR 2026 录用"
 date = "2026-01"
-content = "2篇关于高效具身模型的论文被 ICLR 2026 接收。"
+tags = ["论文"]
+
+[[items]]
+title = "Block-wise Adaptive Caching for Accelerating Diffusion Policy 获 ICLR 2026 录用"
+date = "2026-01"
+tags = ["论文"]
+
+[[items]]
+title = "Prance: Joint token-optimization and structural channel-pruning for adaptive vit inference 获 IEEE TPAMI 录用"
+date = "2025-10"
 tags = ["论文"]

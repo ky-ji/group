@@ -42,7 +42,6 @@ export interface Publication {
   featured?: boolean;
   selected?: boolean;
   preview?: string;
-  screenshot?: string;
   summary?: string;
   researchArea: ResearchArea;
   description?: string;

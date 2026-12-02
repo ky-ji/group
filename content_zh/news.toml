@@ -1,27 +1,35 @@
 [[news]]
 date = "2026-11"
-content = "WM4VLA 和 Rethinking Calibration 获 AAAI 2027 录用 🎉"
+content = "Real-Time VLAs with World Model Foresight 获 AAAI 2027 录用"
+
+[[news]]
+date = "2026-11"
+content = "Rethinking Calibration for Vision–Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity 获 AAAI 2027 录用"
 
 [[news]]
 date = "2026-09"
-content = "ElegantVLA 获 NeurIPS 2026 录用 🎉"
+content = "ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models 获 NeurIPS 2026 录用"
 
 [[news]]
 date = "2026-09"
-content = "TS-DP 获 IEEE TMM 录用 🎉"
+content = "TS-DP: Reinforcement Speculative Decoding for Temporal Adaptive Diffusion Policy Acceleration 获 IEEE TMM 录用"
 
 [[news]]
 date = "2026-05"
-content = "一篇论文被 ICML 2026 接收 🎉"
+content = "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning 获 ICML 2026 录用"
 
 [[news]]
 date = "2026-02"
-content = "一篇论文被 CVPR 2026 接收 🎉"
+content = "Test-time Sparsity for Extreme Fast Action Diffusion 获 CVPR 2026 录用"
 
 [[news]]
 date = "2026-01"
-content = "两篇论文被 ICLR 2026 接收 🎉"
+content = "SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration 获 ICLR 2026 录用"
+
+[[news]]
+date = "2026-01"
+content = "Block-wise Adaptive Caching for Accelerating Diffusion Policy 获 ICLR 2026 录用"
 
 [[news]]
 date = "2025-10"
-content = "一篇论文被 TPAMI 接收 🎉"
+content = "Prance: Joint token-optimization and structural channel-pruning for adaptive vit inference 获 IEEE TPAMI 录用"

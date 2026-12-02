@@ -12,7 +12,6 @@ import {
     DocumentTextIcon
 } from '@heroicons/react/24/outline';
 import { Publication } from '@/types/publication';
-import PaperScreenshot from './PaperScreenshot';
 import { PublicationPageConfig } from '@/types/page';
 import { cn } from '@/lib/utils';
 import { useMessages } from '@/lib/i18n/useMessages';
@@ -200,11 +199,7 @@ export default function PublicationsList({ config, publications, embedded = fals
                             className="bg-white dark:bg-neutral-900 p-6 rounded-xl shadow-sm border border-neutral-200 dark:border-neutral-800 hover:shadow-md transition-all duration-200"
                         >
                             <div className="flex flex-col md:flex-row gap-6">
-                                {pub.screenshot ? (
-                                    <div className="w-full max-w-sm shrink-0 md:w-48">
-                                        <PaperScreenshot file={pub.screenshot} title={pub.title} />
-                                    </div>
-                                ) : pub.preview && (
+                                {pub.preview && (
                                     <div className="w-full md:w-48 flex-shrink-0">
                                         <div className="aspect-video md:aspect-[4/3] relative rounded-lg overflow-hidden bg-neutral-100 dark:bg-neutral-800">
                                             <Image
